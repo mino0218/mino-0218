@@ -130,7 +130,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-800 font-sans selection:bg-red-500 selection:text-white">
+    <div className="min-h-screen bg-slate-100 text-slate-800 font-sans selection:bg-red-500 selection:text-white">
       
       {/* Top Professional Navigation */}
       <nav className="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-slate-100 px-6 py-4">
